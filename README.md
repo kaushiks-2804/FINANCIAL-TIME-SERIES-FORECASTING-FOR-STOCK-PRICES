@@ -56,6 +56,4 @@ python main.py
 - If your dataset has multiple tickers, filter to a single symbol first.
 
 ## Authors
-- Kaushik (211501041)
-- Monika (211501050)
-- Hemanth Raj (211501504)
+- Kaushik
